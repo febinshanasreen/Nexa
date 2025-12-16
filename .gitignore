@@ -1,0 +1,16 @@
+# .NET
+bin/
+obj/
+
+# Test results
+TestResults/
+
+# Reports & Screenshots
+Reports/
+Screenshots/
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
